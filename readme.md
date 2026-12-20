@@ -271,7 +271,7 @@ https://drawsql.app/teams/md-shahidul-islam/diagrams/eventhive
 
 ## Part 2· SQL queries
 
-      # Query 1· Booking history
+      ## Query 1· Booking history
 
       select
       b.id as booking_id,
@@ -287,7 +287,7 @@ https://drawsql.app/teams/md-shahidul-islam/diagrams/eventhive
       inner join events e on b.event_id = e.id
       order by b.id asc
 
-      # Query 2· Events with no booking history
+      ## Query 2· Events with no booking history
 
       select e.id as event_id, e.title, e.category
       from events e
@@ -300,7 +300,7 @@ https://drawsql.app/teams/md-shahidul-islam/diagrams/eventhive
       )
       order by e.id asc
 
-      # Query 3· Available tech events
+      ## Query 3· Available tech events
 
       select
       id as event_id,
@@ -312,5 +312,3 @@ https://drawsql.app/teams/md-shahidul-islam/diagrams/eventhive
       category = 'Technology'
       and available_seats > 0
       and date >= '2027-02-01 09:00:00+06'
-
-
