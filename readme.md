@@ -4,7 +4,8 @@ https://drawsql.app/teams/md-shahidul-islam/diagrams/eventhive
 
 # Create table and insert data into the table
 
-      # Create users  table
+# Create users table
+
       CREATE TABLE users (
       id SERIAL PRIMARY KEY,
       name VARCHAR(100) NOT NULL,
